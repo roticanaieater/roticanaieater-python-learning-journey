@@ -22,7 +22,7 @@ foods = [
         "origin": "Malay",
         "country": "Malaysia",
         "category": "Main Course",
-        "price": 12000,
+        "price": "12000",
         "is_spicy": False,
         "ingredients": ["Rice", "Coconut Milk", "Anchovies"]
     },
@@ -69,7 +69,6 @@ Ini contoh sederhana bagaimana abstraksi data diterapkan dalam sebuah program.
 
 '''
 Mission 1 — Data Inspection
-Easy
 
 Buat program untuk:
 1. Menampilkan seluruh dataset.
@@ -77,9 +76,59 @@ Buat program untuk:
 3. Menampilkan tipe data dari variabel foods.
 4. Menampilkan tipe data dari price, is_spicy, dan ingredients pada makanan pertama.
 '''
+# print('\n')
+# print(" Mission 1 - Data Inspection ".center(100, '-'))
+# print('\n')
+# print("1) ", foods) #1
+# print("2) Jumlah makanan: ", len(foods)) #2
+# print("3)", type(foods)) #3
+# print("4)", 
+#       "Tipe data: \n", 
+#       "- Harga: ", [type(price["price"]) for price in foods], "\n"
+#       "- Kepedasan: ", [type(spicy["is_spicy"]) for spicy in foods], "\n"
+#       "- Bahan-bahan: ", [type(ingredients["ingredients"]) for ingredients in foods])
+
+'''
+Mission 2 — Data Extraction
+
+Ambil informasi berikut dari dataset:
+1. Nama makanan pertama.
+2. Negara asal makanan ketiga.
+3. Harga makanan kedua.
+4. Bahan kedua dari makanan pertama.
+5. Dua makanan terakhir menggunakan slicing.
+
+'''
+
+# print('\n')
+# print(" Mission 2 - Data Extraction ".center(100, '-'))
+# print('\n')
+# print("1) Nama makanan pertama:", foods[0]["name"])
+# print("2) Negara asal makanan ketiga:", foods[2]["country"] )
+# print("3) Harga makanan kedua:", foods[1]["price"])
+# print("4) Bahan kedua dari makanan pertama:", foods[0]["ingredients"][1])
+# print("5) Dua makanan terakhir menggunakan slicing:", foods[3:])
+
+'''
+Mission 3 — Data Classification
+
+Buat tiga variabel collection baru:
+1. countries: negara yang tersedia.
+2. food_names: seluruh nama makanan.
+3. unique_categories: kategori makanan yang unik menggunakan set.
+Kemudian:
+- Coba masukkan negara yang sama dua kali ke dalam set.
+- Periksa apakah duplikasi tersebut tetap muncul.
+- Buat tuple yang berisi tiga negara Asia Tenggara.
+Materi: List, tuple, set, uniqueness, unordered collection.
+
+'''
+
 print('\n')
-print(" Mission 1 - Data Inspection ".center(100, '-'))
+print(" Mission 3 - Data Classification ".center(100, '-'))
 print('\n')
-print(foods) #1
-print("Jumlah makanan: ", len(foods)) #2
-print(type(foods)) #3
+
+countries = foods["country"]
+food_names = foods["name"]
+unique_categories = foods["category"]
+
